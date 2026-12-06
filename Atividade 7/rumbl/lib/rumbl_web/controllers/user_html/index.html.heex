@@ -1,0 +1,15 @@
+<Layouts.app flash={@flash}>
+  <h1>Listing Users</h1>
+  <table class="tabela-usuarios">
+    <%= for user <- @users do %>
+      <tr>
+        <td><.user user={user} /></td>
+        <td><.link navigate={~p"/users/#{user.id}"}>View</.link></td>
+        <%!-- Atividade 7: GET /users/:id/edit (edit/2) --%>
+        <td><.link navigate={~p"/users/#{user.id}/edit"}>Edit</.link></td>
+        <%!-- Atividade 7: method="delete" envia DELETE /users/:id (delete/2) --%>
+        <td><.link href={~p"/users/#{user.id}"} method="delete" data-confirm="Are you sure?">Delete</.link></td>
+      </tr>
+    <% end %>
+  </table>
+</Layouts.app>

@@ -15,3 +15,5 @@ Atividades da disciplina INF 321 (UFV).
   - [Rota multilíngue dinâmica (Phoenix)](Atividade%204/README.md)
 - Atividade 5
   - [Domínio de vídeos no Rumbl (Phoenix)](Atividade%205/README.md)
+- Atividade 7
+  - [Persistência e validações de usuários no Rumbl (Phoenix + Ecto)](Atividade%207/README.md)
