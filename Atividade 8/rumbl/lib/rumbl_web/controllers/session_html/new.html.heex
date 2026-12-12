@@ -1,0 +1,15 @@
+<Layouts.app flash={@flash} current_user={@current_user}>
+  <h1>Login</h1>
+  <%!-- Unidade 4.4: login não tem changeset; to_form agrupa os campos em "session" --%>
+  <.form :let={f} for={to_form(%{}, as: :session)} action={~p"/sessions"}>
+    <div>
+      <.input field={f[:username]} type="text" placeholder="Username" />
+    </div>
+    <div>
+      <.input field={f[:password]} type="password" placeholder="Password" />
+    </div>
+    <div>
+      <.button type="submit">Log in</.button>
+    </div>
+  </.form>
+</Layouts.app>

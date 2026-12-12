@@ -17,3 +17,5 @@ Atividades da disciplina INF 321 (UFV).
   - [Domínio de vídeos no Rumbl (Phoenix)](Atividade%205/README.md)
 - Atividade 7
   - [Persistência e validações de usuários no Rumbl (Phoenix + Ecto)](Atividade%207/README.md)
+- Atividade 8
+  - [Autenticação e autorização de usuários no Rumbl (Phoenix)](Atividade%208/README.md)
